@@ -1,0 +1,51 @@
+<svg width="1000" height="220" viewBox="0 0 1000 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+
+    
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+
+    
+    <pattern id="geo-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-width="0.5" stroke-opacity="0.08" />
+      <circle cx="40" cy="40" r="1" fill="#38bdf8" fill-opacity="0.15" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1000" height="220" rx="12" fill="url(#bg-grad)" />
+  <rect width="1000" height="220" rx="12" fill="url(#geo-grid)" />
+
+  
+  <path d="M -50 180 Q 250 110 500 175 T 1050 140" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.15" />
+  <path d="M -50 200 Q 300 135 550 190 T 1050 165" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-opacity="0.15" />
+  <path d="M 650 -20 Q 780 90 950 40 T 1050 110" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.12" />
+
+  
+  <rect x="45" y="32" width="135" height="26" rx="13" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1" />
+  <circle cx="62" cy="45" r="4" fill="#38bdf8" />
+  <text x="74" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="bold" fill="#38bdf8" letter-spacing="0.5">
+    @VitorBD32
+  </text>
+
+  
+  <text x="500" y="108" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+    Vitor Oliveira
+  </text>
+
+  
+  <rect x="340" y="124" width="320" height="3" rx="1.5" fill="url(#accent-grad)" />
+
+  
+  <text x="500" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#94a3b8" letter-spacing="0.5">
+    Full-Stack Developer  •  Geoprocessing  •  Data &amp; AI
+  </text>
+</svg>
