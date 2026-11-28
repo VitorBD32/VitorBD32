@@ -1,7 +1,7 @@
 <!-- 1. BANNER PRÓPRIO COM LINK PARA O LINKEDIN -->
 <div align="center">
   <a href="https://www.linkedin.com/in/vitor-de-brito-a7ab04226/" target="_blank">
-    <img width="100%" src="./banner.svg" alt="Vitor Oliveira - Full-Stack Developer, Geoprocessing & AI" />
+    <img width="100%" src="./banner.svg?v=2" alt="Vitor Oliveira - Full-Stack Developer, Geoprocessing & AI" />
   </a>
 </div>
 
@@ -39,8 +39,6 @@
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,gitlab,grafana" />
 
 </div>
-
----
 
 ---
 
