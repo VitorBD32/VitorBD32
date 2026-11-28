@@ -1,12 +1,14 @@
-<!-- 1. BANNER DO TOPO (CAPSULE RENDER) -->
+<!-- 1. BANNER PRÓPRIO COM LINK PARA O LINKEDIN -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,100:1b263b&height=200&section=header&text=Vitor%20Oliveira&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Geoprocessing%20%26%20AI&descSize=20&descAlignY=62" />
+  <a href="https://www.linkedin.com/in/vitor-de-brito-a7ab04226/" target="_blank">
+    <img width="100%" src="./banner.svg" alt="Vitor Oliveira - Full-Stack Developer, Geoprocessing & AI" />
+  </a>
 </div>
 
 <!-- 2. TEXTO ANIMADO DIGITANDO (TYPING SVG) -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Geoprocessing+%26+Spatial+Data;AI+%26+RAG+Pipelines" alt="Typing SVG" />
+  <a href="https://www.linkedin.com/in/vitor-de-brito-a7ab04226/" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Ruby+on+Rails+%26+Python+Developer;Spatial+Data%2C+PostGIS+%26+QGIS;AI+Pipelines%2C+RAG+%26+Data+Engineering" alt="Typing SVG" />
   </a>
 </div>
 
@@ -43,7 +45,7 @@
 ### 🧡 Contato
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/vitor-de-brito-a7ab04226" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/vitor-de-brito-a7ab04226/" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Vitor Oliveira" />
   </a>
 </div>
