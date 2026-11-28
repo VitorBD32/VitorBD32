@@ -42,7 +42,9 @@
 
 ---
 
-### 🧡 Contato
+---
+
+### 📱 Contato
 
 <div align="center">
   <a href="https://www.linkedin.com/in/vitor-de-brito-a7ab04226/" target="_blank">
