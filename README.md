@@ -31,7 +31,7 @@
 <br/><br/>
 
 #### Front-end & Mobile
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,flutter,dart" />
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,flutter,dart,swift" />
 
 <br/><br/>
 
