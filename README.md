@@ -8,13 +8,13 @@
 <!-- 2. TEXTO ANIMADO DIGITANDO (TYPING SVG) -->
 <div align="center">
   <a href="https://www.linkedin.com/in/vitor-de-brito-a7ab04226/" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Ruby+on+Rails+%26+Python+Developer;Spatial+Data%2C+PostGIS+%26+QGIS;AI+Pipelines%2C+RAG+%26+Data+Engineering" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Computer+Scientist+%26+Software+Engineer;Ruby+on+Rails+%26+Python+Developer;Spatial+Data%2C+PostGIS+%26+QGIS;AI+Pipelines%2C+RAG+%26+Data+Engineering" alt="Typing SVG" />
   </a>
 </div>
 
 ### Sobre mim
 
-- Graduando em **Ciências da Computação** na UESPI (conclusão em Dez/2026)
+- **Cientista da Computação** (Bacharel em Ciências da Computação pela UESPI)
 - **Engenheiro Cartógrafo e Agrimensor** (UFPI) e Especialista em Perícia e Gestão Ambiental
 - Desenvolvedor Full-Stack (Estagiário de TI) na **SEGES / TJPI**
 - Foco em sistemas web escaláveis, dados geoespaciais e pipelines de IA
